@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile Page</title>
+  <link rel="stylesheet" href="profile.css"/>
+</head>
+<body>
+                <header>
+            <a href="#home.html" class="header" title="Home"></a>
+
+        </header>
+        <header class="header">
+            <div class="top-bar">
+                <div class="email-container">
+                <a href="index.html">
+                    <img src="images/logo nama cookies.png" alt="Email Icon" class="email-img">
+                </a>
+            </div>
+                    
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/cookiebox0_0/" target="_blank">
+                        <img src="images/IG.png" alt="Instagram">
+                    </a>
+                    <a href="https://www.tiktok.com/@cookieboxbakery?lang=en" target="_blank">
+                        <img src="images/tiktokkkkkkk.png" alt="Tiktok">
+                    </a>
+                    <a href="https://x.com/CookieboxB" target="_blank">
+                        <img src="images/twiterrrr.png" alt="Twitter">
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCg6j-rt4mu0LeHiMO_pLS7w" target="_blank">
+                        <img src="images/YOUTUBE.png" alt="YouTube">
+                    </a>
+                </div>            
+                <nav class="auth-links">
+                    <a href="home.html">Home</a>
+                </nav>
+                
+            </div>
+        </header>
+    <section class="profile-section">
+      <h3 class="profile-title" id="profileTitle">Profile</h3>
+      <div class="profile-content">
+        <section class="profile-left">
+          <div class="profile-photo-edit">
+            <img src="images/farah 7 .jpg" class="avatar" id="editProfilePreview" />
+            <input type="file" id="editProfileInput" accept="image/*" />
+            <button type="button" class="upload-photo-btn" id="customUploadBtn">Upload</button>
+          </div>
+    </section>
+    <!-- Tampilan BACA -->
+    <div class="profile-right" id="viewMode">
+      <p><strong>Name:</strong> <span id="viewName">User name</span></p>
+      <p><strong>Email:</strong> <span id="viewEmail">mi@xpaytech.co</span></p>
+      <p><strong>Phone Number:</strong> <span id="viewPhone">+20-01274318900</span></p>
+      <p><strong>Address:</strong><br><span id="viewAddress">285 N Broad St, Elizabeth, NJ<br>07208, USA</span></p>
+      <label for="password">Password:</label>
+      <div class="password-wrapper">
+        <input type="password" id="password" name="password" value="your_password_here">
+        <span id="togglePassword" class="toggle-password">👁️</span>
+      </div>
+      <div style="margin-top: 10px;">
+        <button id="editBtn" class="profile-action-btn">✏️ EDIT PROFILE</button>
+      </div>
+    </div>
+
+    <!-- Tampilan EDIT (PINDAHKAN KELUAR DARI viewMode) -->
+    <form class="profile-right" id="editMode" style="display:none">
+      <label><strong>Name:</strong><br>
+        <input type="text" id="editName" value="User name" />
+      </label><br><br>
+      <label><strong>Email:</strong><br>
+        <input type="email" id="editEmail" value="mi@xpaytech.co" />
+      </label><br><br>
+      <label><strong>Phone Number:</strong><br>
+        <input type="tel" id="editPhone" value="+20-01274318900" />
+      </label><br><br>
+      <label><strong>Address:</strong><br>
+        <textarea id="editAddress">285 N Broad St, Elizabeth, NJ 07208, USA</textarea>
+      </label><br><br>
+      <label><strong>Password:</strong><br>
+        <div class="password-wrapper">
+          <input type="password" id="editPassword" placeholder="Enter your password" />
+          <span id="toggleEditPassword" class="toggle-password">👁️</span>
+        </div>
+      </label><br><br>
+
+      <button type="button" id="saveBtn" class="save-btn">SAVE</button>
+      <button type="button" id="cancelBtn" class="cancel-btn">CANCEL</button>
+    </form>
+  </div>
+</section>
+
+
+  <script src="profile.js"></script>
+</body>
+</html>

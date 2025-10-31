@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formulir Pembayaran</title>
+  <link rel="stylesheet" href="form-payment.css" />
+
+  <!-- Snap.js dari Midtrans (harus di-load sebelum file JS kamu) -->
+  <script src="https://app.sandbox.midtrans.com/snap/snap.js" data-client-key="SB-Mid-client-6ee78M6yyVPPC1_Y"></script>
+
+  <!-- File JavaScript kamu -->
+  <script src="form-payment.js" defer></script>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Formulir Pembayaran</h2>
+    <form id="payment-form">
+      <label for="nama">Nama Pemesan</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Masukkan email" required />
+
+      <label for="noHp">No HP</label>
+      <input type="text" id="noHp" name="noHp" placeholder="Masukkan no hp" required />
+
+      <label for="alamat">Alamat pengiriman</label>
+      <textarea id="alamat" name="alamat" placeholder="Masukkan alamat lengkap" rows="3" required></textarea>
+
+      <div id="final-total-display" style="margin-top: 1em; font-weight: bold;"></div>
+
+      <input type="hidden" name="total_harga" id="total_harga_input" />
+
+      <button type="submit" id="payment-button">Payment Now</button>
+    </form>
+  </div>
+</body>
+</html>

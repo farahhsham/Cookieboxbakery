@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Halaman Pembayaran</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .box { border: 1px solid #ccc; padding: 20px; border-radius: 10px; margin-top: 20px; }
+    .produk { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+
+  <h2>Detail Pembayaran</h2>
+  <div class="box">
+    <p><strong>Nama:</strong> <span id="display-name"></span></p>
+    <p><strong>Email:</strong> <span id="display-email"></span></p>
+    <p><strong>Alamat:</strong> <span id="display-address"></span></p>
+    <p><strong>No HP:</strong> <span id="display-phone"></span></p>
+    <p><strong>Kota:</strong> <span id="display-city"></span></p>
+    <p><strong>Total Pembayaran:</strong> <span id="display-total"></span></p>
+  </div>
+
+  <h3>Produk yang Dibeli</h3>
+  <div class="box" id="product-list"></div>
+
+  <script>
+    const data = JSON.parse(localStorage.getItem("checkoutData"));
+    if (data) {
+      document.getElementById("display-name").textContent = data.name;
+      document.getElementById("display-email").textContent = data.email;
+      document.getElementById("display-address").textContent = data.address;
+      document.getElementById("display-phone").textContent = data.phone;
+      document.getElementById("display-city").textContent = data.city;
+      document.getElementById("display-total").textContent = data.total;
+
+      const productList = document.getElementById("product-list");
+      data.products.forEach(product => {
+        const item = document.createElement("div");
+        item.className = "produk";
+        item.innerHTML = `
+          <p><strong>${product.name}</strong></p>
+          <p>Jumlah: ${product.quantity}</p>
+          <p>Harga: ${product.price}</p>
+          <hr>
+        `;
+        productList.appendChild(item);
+      });
+    }
+  </script>
+
+</body>
+</html>

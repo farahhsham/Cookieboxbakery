@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Cookie Box</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</head>
+<body>
+    <header>
+        <a href="#home.html" class="header" title="Home"></a>
+
+      </header>
+    <header class="header">
+        <div class="top-bar">
+            <div class="email-container">
+            <a href="index.html">
+                <img src="images/logo nama cookies.png" alt="Email Icon" class="email-img">
+            </a>
+        </div>
+                
+            <div class="social-icons">
+                <a href="https://www.instagram.com/cookiebox0_0/" target="_blank">
+                    <img src="images/IG.png" alt="Instagram">
+                </a>
+                <a href="https://www.tiktok.com/@cookieboxbakery?lang=en" target="_blank">
+                    <img src="images/tiktokkkkkkk.png" alt="Tiktok">
+                </a>
+                <a href="https://x.com/CookieboxB" target="_blank">
+                    <img src="images/twiterrrr.png" alt="Twitter">
+                </a>
+                <a href="https://www.youtube.com/channel/UCg6j-rt4mu0LeHiMO_pLS7w" target="_blank">
+                    <img src="images/YOUTUBE.png" alt="YouTube">
+                </a>
+            </div>            
+            <nav class="auth-links">
+                <a href="#" id="login-link">Login</a>
+                <a href="#" id="signup-link">Sign Up</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="banner-container">
+        <img src="images/BGD BANNER.png" alt="Cookie Box Banner" class="banner-img">
+    </div>
+    
+    <!-- Login Section -->
+    <section class="login-container" id="login-section">
+        <div class="login-box">
+            <h2>LOGIN</h2>
+            <form id="login-form">
+                <label for="email">EMAIL</label>
+                <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+
+                <label for="password">PASSWORD</label>
+                <input type="password" id="password" name="password" placeholder="Masukkan password Anda" required>
+
+                <p class="signup-text">
+                    Belum punya akun? <a href="#" id="create-account">Buat akun baru</a>
+                </p>
+
+                <button type="submit">LOGIN</button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Sign Up Section -->
+    <section class="signup-container" id="signup-section" class="active">
+        <div class="signup-box">
+            <h2>SIGN UP</h2>
+            <form id="signup-form">  <!-- Tambahkan ID agar bisa digunakan di JavaScript -->
+                <label for="name">NAMA</label>
+                <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+
+                <label for="email-signup">EMAIL</label>
+                <input type="email" id="email-signup" name="email" placeholder="Masukkan email Anda" required>
+
+                <label for="password-signup">PASSWORD</label>
+                <input type="password" id="password-signup" name="password" placeholder="Masukkan password Anda" required>
+
+                <button type="submit">SIGN UP</button>
+            </form>
+        </div>
+    </section>
+
+    
+
+    <script src="index.js"></script>
+</body>
+</html>

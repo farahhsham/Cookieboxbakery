@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Box Bakery</title>
+    <link rel="stylesheet" href="home.css" id="home.html">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container-header">
+      <div class="header-wrapper">
+        <!-- Logo -->
+        <div class="logo">
+          <a href="home.html">
+            <img src="images/logo nama cookies.png" alt="Logo" width="160" height="36">
+          </a>
+        </div>
+  
+        <!-- Navigation -->
+        <nav class="nav-menu">
+          <ul class="nav-list">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#testimonial">Testimonial</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <!-- Header Right: Search, Cart, User -->
+        <div class="header-right">
+          <form class="search-form" onsubmit="return searchFunction(event)">
+            <input type="search" id="searchInput" placeholder="Search Here..." required>
+            <button type="submit"><i class="uil uil-search"></i></button>
+          </form>
+            <!-- Keranjang Belanja: Arahkan ke katalog atau halaman pembelian -->
+            <a href="katalog.html" class="icon-btn">
+              <i class="uil uil-shopping-bag"></i>
+              <span class="cart-count"></span>
+            </a>
+              <!-- Ikon User: Arahkan ke halaman login -->
+              <a href="profile.html" class="icon-btn">
+                <i class="uil uil-user-md"></i>
+              </a>
+
+        </div>        
+        
+      </div>
+    </div>
+  </header>
+  <!-- Header End -->
+  <script>
+    function isInViewport(element) {
+      const rect = element.getBoundingClientRect();
+      return rect.top <= (window.innerHeight || document.documentElement.clientHeight);
+    }
+  
+    function handleScrollAnimation() {
+      const elements = document.querySelectorAll('.animate-on-scroll');
+      elements.forEach(el => {
+        if (isInViewport(el)) {
+          el.classList.add('visible');
+        }
+      });
+    }
+  
+    window.addEventListener('load', handleScrollAnimation);
+    window.addEventListener('scroll', handleScrollAnimation);
+  </script>  
+  
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content fade-in">
+            <h2>Welcome To Cookie Box</h2>
+            <h3></h3>
+            <p><strong>Baking dreams into a reality,<br> one delicious creation at a time!</strong></p>
+            <div class="order-btn-container">
+                <button class="order-btn">Order Now!</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Produk -->
+    <section class="products fade-in"id="gallery">
+        <h2>Cookies to make your day special!</h2>
+        <div class="product-list">
+            <div class="product slide-in">
+                <img src="images/STRAWBERRY SWIRL D.png" alt="Strawberry Swirl Delight">
+                <p>Strawberry Swirl Delight</p>
+                <span>Rp. 20.000,00</span>
+            </div>
+            <div class="product slide-in">
+                <img src="images/CONFETTI BIRTHDAY B.png" alt="Confetti Birthday Bash">
+                <p>Confetti Birthday Bash</p>
+                <span>Rp. 20.000,00</span>
+            </div>
+            <div class="product slide-in">
+                <img src="images/PINK VELVET D.png" alt="Pink Velvet Dream">
+                <p>Pink Velvet Dream</p>
+                <span>Rp. 20.000,00</span>
+            </div>
+            <div class="product slide-in">
+                <img src="images/WHIPPED WONDER T.png" alt="Whipped Wonder Tart">
+                <p>Whipped Wonder Tart</p>
+                <span>Rp. 35.000,00</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Toko -->
+    <section class="about fade-in" id="about">
+        <div class="about-text">
+            <h2>COOKIE BOX</h2>
+            <p>Cookie Box adalah toko yang menjual berbagai jenis kue lezat. Kami menawarkan pilihan untuk memenuhi setiap selera! Baik itu kue lembut, renyah, atau yang diisi dengan krim lezat, kami punya sesuatu yang spesial untuk Anda.</p>
+        </div>
+        <img src="images/COOKIE BOX ATAS.png" alt="Cookies">
+    </section>
+
+    <!-- Bahan Premium -->
+    <section class="ingredients fade-in">
+        <img src="images/OUR INGREDIENTS BAWAH.png" alt="Ingredients">
+        <div class="ingredients-text">
+            <h2>OUR INGREDIENTS</h2>
+            <p>Kue kami dibuat dengan bahan berkualitas tinggi, dipanggang segar setiap hari, dan dibuat dengan cinta untuk memberikan keseimbangan rasa dan tekstur yang sempurna.</p>
+        </div>
+    </section>
+
+    <section class="menu"id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <img src="images/katalog/CAN BERRYY.png" alt="Cornflakes">
+            <h3>Cranberry Cornflakes Cookies</h3>
+            <p>Cranberry Cornflakes Cookies are crunchy, sweet cookies with a hint of tangy cranberry flavor.</p>
+          </div>
+          <div class="menu-item">
+            <img src="images/MIX FRUIT COOKIES.png" alt="Mix Fruit Cookies">
+            <h3>Mix Fruit Cookies</h3>
+            <p>Mix Fruit Cookies are sweet, buttery cookies filled with colorful dried fruits for a chewy, fruity bite.</p>
+          </div>
+          <div class="menu-item">
+            <img src="images/CHOCOLATE CHIPPP.png" alt="Chocolate Chip Cookies">
+            <h3>Chocolate Chip Cookies</h3>
+            <p>Chocolate Chip Cookies are classic, soft or crunchy cookies loaded with sweet chocolate chips.</p>
+        </div>
+      </section>
+
+      <!--Customer Service-->
+      <section class="testimonial-section"id="testimonial">
+        <h2>What our Customer say?</h2>
+        <p class="subtext">Hear from our customers about their experience at Cookie Box Bakery, where satisfaction is our priority.</p>
+    
+        <div class="avatars" id="avatar-list"></div>
+    
+        <div class="testimonial-card" id="testimonial-card">
+    
+    
+          <h3 id="name">Name</h3>
+          <p class="country" id="country">Country</p>
+    
+          <!-- Rating -->
+        <div class="rating-stars" id="stars">⭐⭐⭐⭐⭐</div>
+            <p class="message" id="message">Message</p>
+    
+            <div class="nav-arrows">
+                <button class="arrow left" onclick="prevTestimonial()">&#8592;</button>
+                <button class="arrow right" onclick="nextTestimonial()">&#8594;</button>
+            </div>
+        </div>
+      </section>
+       <!--Contact Us dan footer-->
+       <section class="contact-section" id="contact">
+        <div class="contact-hero">
+          <img src="images/bdg cookiiess (1) (1).jpg" alt="Bread background" class="hero-bg" />
+          <div class="hero-text">
+            <h1>Contact Us</h1>
+            <p>Thank you for visiting our website. If you have any questions or would like to place an order, please contact us using the form below</p>
+          </div>
+        </div>
+    
+        <div class="contact-content">
+          <div class="contact-left">
+            <div class="info-grid">
+              <div class="info-card">
+                <img src="images/icon igg.png" alt="Instagram" class="info-icon" />
+                <h4>Instagram</h4>
+                <p>@cookieboxbakery</p>
+              </div>
+              <div class="info-card">
+                <img src="images/akun nomor.png" alt="WhatsApp" class="info-icon" />
+                <h4>WhatsApp</h4>
+                <p>089 123-234-345</p>
+              </div>
+              <div class="info-card">
+                <img src="images/icon email.png" alt="Email" class="info-icon" />
+                <h4>Email</h4>
+                <p>support@site.com</p>
+              </div>
+              <div class="info-card">
+                <img src="images/icon shop.png" alt="Our Shop" class="info-icon" />
+                <h4>Our Shop</h4>
+                <p>2463 Oak Ridge Omaha, CA 90866</p>
+              </div>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387196.07665879064!2d-74.30914977179596!3d40.69667269554806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20New%20York%2C%20USA!5e0!3m2!1sen!2sid!4v1745848659778!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>              
+          </div>
+    
+          <div class="contact-form">
+            <h3>Get In Touch</h3>
+            <p>Looking to order a custom cake or ask about our latest cakes? We're here to assist! Get in touch with us and let’s make your day sweeter with our delightful treats</p>
+            <form id="contactForm">
+              <input type="text" name="name" placeholder="Name" required />
+              <input type="email" name="email" placeholder="Email" required />
+              <input type="text" name="subject" placeholder="Subject" />
+              <textarea name="message" rows="5" placeholder="Message" required></textarea>
+              <button type="submit">Send Now</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+                <div class="features">
+          <div class="feature-item">
+            <div class="icon-wrapper">
+              <img src="images/shopping.png" alt="Free Shipping" class="icon">
+            </div>
+            <div class="text">
+              <h4>Free Shipping</h4>
+              <p>Free shipping for orders over Rp 180,000</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="icon-wrapper">
+              <img src="images/payment.png" alt="Flexible Payment" class="icon">
+            </div>
+            <div class="text">
+              <h4>Flexible Payment</h4>
+              <p>Multiple secure payment options</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="icon-wrapper">
+              <img src="images/support.png" alt="24x7 Support" class="icon">
+            </div>
+            <div class="text">
+              <h4>24×7 Support</h4>
+              <p>We support online all days.</p>
+            </div>
+          </div>
+        </div>
+
+
+      <!--Section Footer-->
+           <!-- Footer Start -->
+<footer class="site-footer">
+  <div class="container footer-container">
+    <!-- Logo & Description -->
+    <div class="footer-column">
+      <div class="footer-logo-container">
+        <img src="images/logo.png" alt="Logo" class="footer-logo" />
+      </div>
+      <p>This footer includes the logo, opening hours, important links, company info, and social media links. All elements are responsive for a clean layout on all devices.</p>
+      <div class="footer-socials">
+        <a href="#"><i class="uil uil-facebook-f"></i></a>
+        <a href="#"><i class="uil uil-twitter"></i></a>
+        <a href="#"><i class="uil uil-instagram"></i></a>
+        <a href="#"><i class="uil uil-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Open Hours -->
+    <div class="footer-column open-hours">
+      <h4>Open Hours</h4>
+      <p>🕒 Mon–Tue: 9am – 22pm</p>
+      <p>🕒 Fri–Sun: 11am – 22pm</p>
+    </div>
+    
+
+    <!-- Links -->
+    <div class="footer-column">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#testimonial">Testimonial</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Company Info -->
+    <div class="footer-column">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>Copyright © 2025 <span> Cookie Box Bakerry </span> All Rights Reserved</p>
+  </div>
+</footer>
+<!-- Footer End -->
+
+    <script src="home.js"></script>
+</body>
+</html>

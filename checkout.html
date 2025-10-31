@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Keranjang Belanja</title>
+  <link rel="stylesheet" href="checkout.css" />
+</head>
+<body>
+
+  <header>
+    <a href="home.html" class="header" title="Home"></a>
+  </header>
+
+  <header class="header">
+    <div class="top-bar">
+      <div class="email-container">
+        <a href="index.html">
+          <img src="images/logo nama cookies.png" alt="Logo" class="email-img">
+        </a>
+      </div>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/cookiebox0_0/" target="_blank"><img src="images/IG.png" alt="Instagram"></a>
+        <a href="https://www.tiktok.com/@cookieboxbakery?lang=en" target="_blank"><img src="images/tiktokkkkkkk.png" alt="Tiktok"></a>
+        <a href="https://x.com/CookieboxB" target="_blank"><img src="images/twiterrrr.png" alt="Twitter"></a>
+        <a href="https://www.youtube.com/channel/UCg6j-rt4mu0LeHiMO_pLS7w" target="_blank"><img src="images/YOUTUBE.png" alt="YouTube"></a>
+      </div>
+      <nav class="auth-links">
+        <a href="home.html">Home</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="payment.html">Payment</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="title elegant-title">
+    <h2>🛒 Keranjang Belanja!</h2>
+    <p class="subtitle">Cek kembali item pilihanmu sebelum checkout, selamat berbelanja!</p>
+  </div>
+
+  <div class="container">
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="order-summary">
+      <h3>Ringkasan Pesanan</h3>
+      <div class="summary-item">
+        <span>Jumlah Barang</span>
+        <span id="item-count">0</span>
+      </div>
+      <div class="summary-item">
+        <span>Harga sebelum diskon</span>
+        <span id="original-price" class="summary-before">Rp0</span>
+      </div>
+      <div class="summary-item">
+        <span>Total Harga</span>
+       <span id="total-price" class="summary-total">Rp0</span>
+      </div>
+
+      <div class="coupon-section">
+        <input type="text" id="coupon-code" placeholder="Masukkan kode kupon" />
+        <button id="apply-btn" class="coupon-btn apply-btn" onclick="applyCoupon()">Terapkan</button>
+        <button id="remove-btn" class="coupon-btn remove-btn" style="display: none;" onclick="removeCoupon()">Hapus Kupon</button>
+        <div id="coupon-notification" class="coupon-discount"></div>
+      </div>
+      <button class="checkout-btn" id="checkout-button">Lanjut ke Pembayaran</button>
+      <button class="clear-btn" id="clear-button" onclick="clearAll()">Hapus Semua Produk</button>
+    </div>
+  </div>
+
+  <script src="checkout.js"></script>
+</body>
+</html>
